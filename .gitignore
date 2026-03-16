@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/ETL_Public_backup
+/ETL_Public_upgradeReport
+/ETL_Public (backup).fmw
